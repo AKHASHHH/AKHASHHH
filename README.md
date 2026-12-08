@@ -53,7 +53,7 @@ endclass
 
 I'm a Computer Engineering graduate student at **New York University** focused on **digital design and verification**.
 
-My work includes **UVM testbench development, SystemVerilog Assertions, constrained-random verification, functional coverage, register abstraction, formal verification, CDC, mutation testing, and regression automation**.
+My work includes **UVM testbench development, SystemVerilog Assertions, constrained-random verification, functional coverage, register abstraction, formal verification, CDC, MBIST, mutation testing, and regression automation**.
 
 I'm currently looking for **full-time Design Verification Engineer opportunities** beginning around my **December 2026 graduation**.
 
@@ -68,6 +68,7 @@ I'm currently looking for **full-time Design Verification Engineer opportunities
 ![UVM](https://img.shields.io/badge/UVM-Verification%20Methodology-7c3aed?style=flat-square)
 ![SVA](https://img.shields.io/badge/SVA-Assertions-7c3aed?style=flat-square)
 ![RAL](https://img.shields.io/badge/RAL-Register%20Verification-7c3aed?style=flat-square)
+![MBIST](https://img.shields.io/badge/MBIST-Memory%20Self--Test-7c3aed?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-Automation-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-Programming-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Tcl](https://img.shields.io/badge/Tcl-Scripting-e34c26?style=flat-square)
@@ -83,6 +84,8 @@ I'm currently looking for **full-time Design Verification Engineer opportunities
 ![VC Formal](https://img.shields.io/badge/Synopsys-VC%20Formal-red?style=flat-square)
 ![VC Static](https://img.shields.io/badge/Synopsys-VC%20Static%20%2F%20SpyGlass%20CDC-red?style=flat-square)
 ![URG](https://img.shields.io/badge/Synopsys-URG%20Coverage-red?style=flat-square)
+![Design Compiler](https://img.shields.io/badge/Synopsys-Design%20Compiler%20%28coursework%29-red?style=flat-square)
+![SDC](https://img.shields.io/badge/SDC-Synthesis%20Constraints-555555?style=flat-square)
 ![Bash](https://img.shields.io/badge/Bash-Scripting-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 </div>
@@ -98,6 +101,8 @@ I'm currently looking for **full-time Design Verification Engineer opportunities
 - **RAL:** Front-door and back-door register access
 - **Formal Verification:** Safety properties, bounded liveness, counterexample analysis, and k-induction
 - **CDC:** Gray-coded pointers, synchronizers, and independent clock-domain verification
+- **MBIST / Memory Test:** SRAM self-test architecture, data backgrounds, expected-data comparison, and normal/BIST mode selection
+- **Synthesis Constraints:** Design Compiler flow setup and SDC clock, I/O delay, load, fanout, uncertainty, and latency constraints (coursework)
 - **Mutation Testing:** Controlled RTL fault injection, checker sensitivity analysis, assertion coverage, and waveform-based root-cause debugging
 - **Automation:** Python and Bash-based compilation, regression, seed management, and coverage collection
 
@@ -114,6 +119,16 @@ I'm currently looking for **full-time Design Verification Engineer opportunities
 - Closed **100% of modeled functional coverage bins** and achieved **100% DUT line coverage** and **93.94% DUT branch coverage**
 - Completed the automated regression with **12/12 directed tests passing**, **0 UVM or RAL errors/fatals**, and **0 SVA failures**
 
+
+---
+
+### 🔷 [Memory Built-In Self-Test for a 64x8 SRAM](https://github.com/AKHASHHH/Memory-Built-In-Self-Test-for-64x8-SRAM)
+
+> SystemVerilog · MBIST · SRAM · Directed Verification · Synopsys VCS · Design Compiler / SDC
+
+- Integrated a **64 x 8-bit single-port SRAM** MBIST top level with a controller FSM, 10-bit address/control counter, six-pattern generator, comparator, and normal/test-mode multiplexers
+- Refined **seven directed, self-checking testbenches** covering the control/datapath modules, SRAM access, mode selection, counter boundaries, and fail-flag gating
+- Prepared a **Design Compiler synthesis setup and SDC constraints**; documented the architecture, verification scope, current integration limitations, and remaining validation work in the project README
 
 ---
 
@@ -169,11 +184,15 @@ I'm currently looking for **full-time Design Verification Engineer opportunities
 
 ### Languages
 
-`C` · `C++` · `Python` · `Tcl` · `Bash` · `Verilog` · `SystemVerilog`
+`C` · `C++` · `Python` · `Tcl` · `Bash` · `tcsh` · `Verilog` · `SystemVerilog`
 
 ### Verification
 
 `UVM` · `Constrained-Random Verification` · `SVA` · `Functional Coverage` · `Assertion Coverage` · `RAL` · `Scoreboards` · `Mutation Testing` · `Regression`
+
+### DFT / Memory
+
+`MBIST` · `SRAM` · `Memory Test Patterns` · `Expected-Data Comparison` · `Normal/BIST Mode Selection` · `Asynchronous FIFOs`
 
 ### Protocols
 
@@ -185,7 +204,7 @@ I'm currently looking for **full-time Design Verification Engineer opportunities
 
 ### Tools
 
-`Synopsys VCS` · `Synopsys URG` · `Verdi` · `VC Formal` · `VC Static / SpyGlass CDC` · `Cadence Xcelium` · `Design Compiler` · `Genus` · `Innovus` · `Xilinx Vivado` · `Git` · `Linux`
+`Synopsys VCS` · `Synopsys URG` · `Verdi` · `VC Formal` · `VC Static / SpyGlass CDC` · `Cadence Xcelium` · `Design Compiler (coursework)` · `SDC` · `Genus` · `Innovus` · `Xilinx Vivado` · `Git` · `Linux`
 
 </div>
 
@@ -226,7 +245,7 @@ Graduated **April 2024**
 
 - 🔍 Seeking **Full-Time Design Verification Engineer** opportunities
 - 🎓 Completing my **MS in Computer Engineering at NYU**
-- 🧪 Applying **UVM, SVA, Formal Verification, CDC, mutation testing, and constrained-random verification** across hardware projects
+- 🧪 Applying **UVM, SVA, Formal Verification, CDC, MBIST, mutation testing, and constrained-random verification** across hardware projects
 - 🐍 Using **Python and Bash** to automate simulations, regressions, results analysis, and coverage collection
 - 📚 Continuing to strengthen digital design, computer architecture, and verification fundamentals
 
